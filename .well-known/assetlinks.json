@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.malariaanddengue.boardwidget",
+    "sha256_cert_fingerprints": ["F3:7D:0D:7F:29:63:5A:56:3E:D9:EA:B0:94:28:C4:3E:10:6B:18:47:9A:92:76:FA:90:4D:5C:BB:9E:7F:C2:8B"]
+  }
+}]
